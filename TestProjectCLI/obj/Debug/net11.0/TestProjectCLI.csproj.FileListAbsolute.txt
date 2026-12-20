@@ -1,0 +1,17 @@
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI.deps.json
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI.runtimeconfig.json
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI.runtimeconfig.dev.json
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI.dll
+/home/iamstupid/Repository/NET/TestProjectCLI/bin/Debug/net11.0/TestProjectCLI.pdb
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.GeneratedMSBuildEditorConfig.editorconfig
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.AssemblyInfoInputs.cache
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.AssemblyInfo.cs
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.csproj.CoreCompileInputs.cache
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.sourcelink.json
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.dll
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/refint/TestProjectCLI.dll
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.pdb
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProjectCLI.genruntimeconfig.cache
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/ref/TestProjectCLI.dll
+/home/iamstupid/Repository/NET/TestProjectCLI/obj/Debug/net11.0/TestProj.0A47A705.Up2Date
