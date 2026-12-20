@@ -18,3 +18,11 @@ we can to verify with the commmand
 ```bash
 dotnet --version
 ```
+## CREATE PROJECT CONSOLE
+we can to use the next command to CLI Project.
+Command *new* is to create projects *.NET*.
+Template *console* is of CLI projects.
+Option *-o* to describe the output project path.
+```bash
+dotnet new console -o [project_folder]
+```
