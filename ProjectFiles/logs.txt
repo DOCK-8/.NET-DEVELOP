@@ -1,0 +1,21 @@
+=======================
+======COMMANDS=========
+=======================
+hola
+como estas
+=======================
+======COUNTS=========
+==========3====================================
+======COMMANDS=========
+=======================
+hola como estas
+somos amigos
+verdad
+este es el log
+gerrero de marly
+anny
+triste historia
+como esta
+=======================
+======COUNTS=========
+==========8=============

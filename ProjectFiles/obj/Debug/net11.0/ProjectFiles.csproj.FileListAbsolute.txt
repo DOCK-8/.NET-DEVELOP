@@ -1,0 +1,17 @@
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles.deps.json
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles.runtimeconfig.json
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles.runtimeconfig.dev.json
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles.dll
+/home/iamstupid/Repository/NET/ProjectFiles/bin/Debug/net11.0/ProjectFiles.pdb
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.GeneratedMSBuildEditorConfig.editorconfig
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.AssemblyInfoInputs.cache
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.AssemblyInfo.cs
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.csproj.CoreCompileInputs.cache
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.sourcelink.json
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.dll
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/refint/ProjectFiles.dll
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.pdb
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectFiles.genruntimeconfig.cache
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ref/ProjectFiles.dll
+/home/iamstupid/Repository/NET/ProjectFiles/obj/Debug/net11.0/ProjectF.76B80C08.Up2Date
