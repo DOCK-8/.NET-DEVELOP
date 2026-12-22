@@ -1,0 +1,17 @@
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject.deps.json
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject.runtimeconfig.json
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject.runtimeconfig.dev.json
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject.dll
+/home/iamstupid/Repository/NET/LogicalTestProject/bin/Debug/net11.0/LogicalTestProject.pdb
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.AssemblyInfoInputs.cache
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.AssemblyInfo.cs
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.csproj.CoreCompileInputs.cache
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.sourcelink.json
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.dll
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/refint/LogicalTestProject.dll
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.pdb
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalTestProject.genruntimeconfig.cache
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/ref/LogicalTestProject.dll
+/home/iamstupid/Repository/NET/LogicalTestProject/obj/Debug/net11.0/LogicalT.A7FF71FC.Up2Date
