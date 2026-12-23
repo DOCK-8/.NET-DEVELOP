@@ -1,0 +1,17 @@
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject.deps.json
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject.runtimeconfig.json
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject.runtimeconfig.dev.json
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject.dll
+/home/iamstupid/Repository/NET/ScopeTestProject/bin/Debug/net11.0/ScopeTestProject.pdb
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.GeneratedMSBuildEditorConfig.editorconfig
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.AssemblyInfoInputs.cache
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.AssemblyInfo.cs
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.csproj.CoreCompileInputs.cache
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.sourcelink.json
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.dll
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/refint/ScopeTestProject.dll
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.pdb
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTestProject.genruntimeconfig.cache
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ref/ScopeTestProject.dll
+/home/iamstupid/Repository/NET/ScopeTestProject/obj/Debug/net11.0/ScopeTes.641F7AB9.Up2Date
