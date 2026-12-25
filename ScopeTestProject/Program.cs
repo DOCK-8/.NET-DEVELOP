@@ -103,7 +103,7 @@ do {
         MonsterHealth = Damage(MonsterHealth, rd.Next(0, 11));
 } while (HeroHealth > 0 && MonsterHealth > 0);
 Console.WriteLine($"{(HeroHealth > MonsterHealth ? "Heroes" : "Monsters")} wins!");
-*/
+// VERIFY INT USER VALUE INTO RANGE
 int value = 0;
 Console.WriteLine("Enter an integer value between 5 and 10");
 do{
@@ -117,3 +117,23 @@ do{
     }
 } while (!(value <= 10 && value >= 5));
 Console.WriteLine($"Your input value ({value}) has been accepted.");
+//SECOND PROJECT - KNOW IF IS A CORRECT STRING VALUE
+String[] roles = ["Administrador","Manager","User"];
+bool StringVerify(String UserValue){
+    foreach(String data in roles)
+        if (String.Equals(UserValue, data))
+            return true;
+    return false;
+}
+String? role = "";
+bool isAnswer = true;
+Console.WriteLine("Enter your role name (Administrator, Manager, or User)");
+do {
+    role = Console.ReadLine() ?? "Pepe";
+    isAnswer = StringVerify(role);
+    if (!isAnswer)
+        Console.WriteLine($"The role name that you entered, \"{role}\" is not valid. Enter your role name (Administrator, Manager, or User)");
+} while(!isAnswer);
+Console.WriteLine($"Your input value ({role}) has been accepted.");
+*/
+//THIRD PROJECT - STRING CONTENT TO STRING ARRAY
