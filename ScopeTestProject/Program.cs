@@ -88,7 +88,7 @@ while(value != 3){
         continue;
     Console.WriteLine(value);
 }
-*/
+//HERO VS MONSTER PROJECT
 static int Damage(int health, int damage) => health - damage;
 
 int HeroHealth = 10;
@@ -103,3 +103,17 @@ do {
         MonsterHealth = Damage(MonsterHealth, rd.Next(0, 11));
 } while (HeroHealth > 0 && MonsterHealth > 0);
 Console.WriteLine($"{(HeroHealth > MonsterHealth ? "Heroes" : "Monsters")} wins!");
+*/
+int value = 0;
+Console.WriteLine("Enter an integer value between 5 and 10");
+do{
+    if (int.TryParse(Console.ReadLine(), out value)) {
+        if (value > 10 || value < 5){
+            Console.WriteLine($"You entered {value}. Please enter a number between 5 and 10.");
+        }
+    }
+    else{
+        Console.WriteLine("Sorry, you entered an invalid number, please try again");
+    }
+} while (!(value <= 10 && value >= 5));
+Console.WriteLine($"Your input value ({value}) has been accepted.");
