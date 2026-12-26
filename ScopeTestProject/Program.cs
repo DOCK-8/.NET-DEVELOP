@@ -137,3 +137,19 @@ do {
 Console.WriteLine($"Your input value ({role}) has been accepted.");
 */
 //THIRD PROJECT - STRING CONTENT TO STRING ARRAY
+String [] SubString(String StringArray, char symbol){
+    int point = 0;
+    point = StringArray.IndexOf(symbol);
+    if (point == -1){
+        point = StringArray.Length;
+        return [StringArray.Substring(0,point)];
+    }
+    return [StringArray.Substring(0,point),.. SubString(StringArray.Substring(point+2),symbol)];
+}
+String[] myStrings = new string[2] { "I like pizza. I like roast chicken. I like salad", "I like all three of the menu choices" };
+foreach(String datas in myStrings){
+    String[] stringsData = SubString(datas,'.');
+    foreach(String cadena  in stringsData){
+        Console.WriteLine(cadena);
+    }
+}
